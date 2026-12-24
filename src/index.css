@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+:root {
+  /* Customer Brand Palette (Warm Editorial Cotton & Pastel) */
+  --whimsy-ivory: #FAF8F5;
+  --whimsy-terracotta: #C97A63;
+  --whimsy-charcoal: #2C2A29;
+  --whimsy-sage: #7E9181;
+
+  /* Supporting Neutral Surface Tokens */
+  --whimsy-surface: #FFFFFF;
+  --whimsy-surface-warm: #F4EFE9;
+  --whimsy-border: rgba(44, 42, 41, 0.1);
+  --whimsy-muted: #6E6A66;
+
+  /* Admin Clean White & Slate Tokens */
+  --admin-bg: #F8FAFC;
+  --admin-surface: #FFFFFF;
+  --admin-border: #E2E8F0;
+  --admin-ink: #0F172A;
+  --admin-muted: #64748B;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
+    color: var(--whimsy-charcoal);
+    background-color: var(--whimsy-ivory);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    font-family: inherit;
+  }
+}
+
+.font-editorial {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Smooth subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(44, 42, 41, 0.16);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(44, 42, 41, 0.28);
+}
+
+/* Compositor-only entrance animations */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.animate-fade-slide-up {
+  animation: fadeSlideUp 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-fade-in {
+  animation: fadeIn 180ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-slide-in-right {
+  animation: slideInRight 260ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-slide-up,
+  .animate-fade-in,
+  .animate-slide-in-right {
+    animation: none !important;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}

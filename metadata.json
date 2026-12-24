@@ -1,0 +1,6 @@
+{
+  "name": "윔지 (WHIMSY)",
+  "description": "1~7세 아이들을 위한 따뜻하고 감각적인 코튼·파스텔 톤 키즈 라이프스타일 아동복 쇼핑몰",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
