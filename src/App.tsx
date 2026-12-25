@@ -8,6 +8,7 @@ import { Header } from './components/Header';
 import { HeroSection } from './components/HeroSection';
 import { ProductCatalog } from './components/ProductCatalog';
 import { ProductDetailModal } from './components/ProductDetailModal';
+import { ScrollToTopButton } from './components/ScrollToTopButton';
 import { ToastContainer } from './components/ToastContainer';
 import {
   DEFAULT_ADMIN_AUTH,
@@ -346,7 +347,7 @@ export default function App() {
         }}
       />
 
-      <main className="flex-1">
+      <main className="flex-1 pt-16">
         <HeroSection
           storeInfo={storeInfo}
           onExploreCatalog={() => scrollToSection('catalog')}
@@ -402,6 +403,8 @@ export default function App() {
         onSelectProduct={(p) => setSelectedProductId(p.id)}
         onOrderComplete={(msg) => notify(msg, 'success')}
       />
+
+      <ScrollToTopButton />
 
       <ToastContainer toasts={toasts} onDismiss={dismissToast} />
     </div>

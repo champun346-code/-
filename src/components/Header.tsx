@@ -61,10 +61,10 @@ export const Header: React.FC<HeaderProps> = ({
 
   return (
     <header
-      className={`sticky top-0 z-40 transition-colors duration-200 ${
+      className={`fixed top-0 inset-x-0 z-40 transition-all duration-200 ${
         scrolled
-          ? 'bg-[#FAF8F5]/92 backdrop-blur-md border-b border-[#2C2A29]/10'
-          : 'bg-[#FAF8F5]/95 border-b border-transparent'
+          ? 'bg-[#FAF8F5]/95 backdrop-blur-md border-b border-[#2C2A29]/12 shadow-[0_4px_20px_rgba(44,42,41,0.06)]'
+          : 'bg-[#FAF8F5]/95 backdrop-blur-sm border-b border-[#2C2A29]/6'
       }`}
     >
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
